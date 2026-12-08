@@ -287,7 +287,7 @@ export const allMembers: Member[] = [
       `${CDN2}/6913b65c62552a8dac7fc4a5_We%20(1).jpg`,
       `${CDN2}/6913b736f3e8512b490eae21_We%20(2).jpg`,
     ],
-    phone: "253-441-9764",
+    phone: "253-941-3805",
     email: "brittany.guempel@wafd.com",
     website: "https://www.wafd.com",
     facebook: "",
